@@ -1,2 +1,2 @@
 # oi
-lembre de deslogar, ó 
+lembre de deslogar, ó se eu quisesse
